@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | FUSE1</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">FUSE1<span class="dot">.</span></div>
+            <div class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="free-downloads.html">Free Downloads</a>
+                <a href="plugins.html">Plugins</a>
+                <a href="blog.html">Blog</a>
+            </div>
+            <div class="nav-actions">
+                <a href="account.html" class="icon-btn"><i class="fa-regular fa-user"></i></a>
+                <a href="cart.html" class="icon-btn cart-trigger">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-badge">0</span>
+                </a>
+            </div>
+            <div class="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>All Sample Packs</h1>
+            <p>Explore our complete collection of premium sounds.</p>
+        </div>
+    </header>
+
+    <!-- Shop Layout -->
+    <section class="section shop-section">
+        <div class="container shop-container">
+            <!-- Sidebar Filters -->
+            <aside class="shop-sidebar">
+                <div class="filter-group">
+                    <h3>Search</h3>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search packs...">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Genres</h3>
+                    <ul class="filter-list">
+                        <li><label><input type="checkbox"> Trap (12)</label></li>
+                        <li><label><input type="checkbox"> Hip Hop (8)</label></li>
+                        <li><label><input type="checkbox"> House (15)</label></li>
+                        <li><label><input type="checkbox"> Techno (10)</label></li>
+                        <li><label><input type="checkbox"> Lofi (6)</label></li>
+                        <li><label><input type="checkbox"> Ambient (4)</label></li>
+                    </ul>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Price</h3>
+                    <div class="price-range">
+                        <input type="range" min="0" max="100" value="50">
+                        <div class="range-labels">
+                            <span>$0</span>
+                            <span>$100+</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Format</h3>
+                    <ul class="filter-list">
+                        <li><label><input type="checkbox"> WAV Loops</label></li>
+                        <li><label><input type="checkbox"> One Shots</label></li>
+                        <li><label><input type="checkbox"> MIDI</label></li>
+                        <li><label><input type="checkbox"> Presets</label></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Product Grid -->
+            <div class="shop-content">
+                <div class="shop-controls">
+                    <span>Showing 1-12 of 45 results</span>
+                    <select class="sort-select">
+                        <option>Newest First</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Popularity</option>
+                    </select>
+                </div>
+
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="badge new">NEW</span>
+                            <div class="overlay">
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <img src="https://placehold.co/300x300/1a1a1a/3b82f6?text=Eternity" alt="Eternity">
+                        </div>
+                        <div class="product-details">
+                            <div class="product-meta">
+                                <span class="genre">Future Bass</span>
+                                <span class="price">$27.00</span>
+                            </div>
+                            <h3>Eternity Suite</h3>
+                            <button class="btn-add">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="badge hot">HOT</span>
+                            <div class="overlay">
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <img src="https://placehold.co/300x300/1a1a1a/f97316?text=Inferno" alt="Inferno">
+                        </div>
+                        <div class="product-details">
+                            <div class="product-meta">
+                                <span class="genre">Trap</span>
+                                <span class="price">$35.00</span>
+                            </div>
+                            <h3>Inferno Drums</h3>
+                            <button class="btn-add">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="overlay">
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <img src="https://placehold.co/300x300/1a1a1a/10b981?text=Zen" alt="Zen">
+                        </div>
+                        <div class="product-details">
+                            <div class="product-meta">
+                                <span class="genre">Lofi</span>
+                                <span class="price">$20.00</span>
+                            </div>
+                            <h3>Zen Garden</h3>
+                            <button class="btn-add">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="overlay">
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <img src="https://placehold.co/300x300/1a1a1a/8b5cf6?text=Nebula" alt="Nebula">
+                        </div>
+                        <div class="product-details">
+                            <div class="product-meta">
+                                <span class="genre">Ambient</span>
+                                <span class="price">$25.00</span>
+                            </div>
+                            <h3>Nebula Textures</h3>
+                            <button class="btn-add">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="overlay">
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <img src="https://placehold.co/300x300/1a1a1a/d946ef?text=Cyber" alt="Cyber">
+                        </div>
+                        <div class="product-details">
+                            <div class="product-meta">
+                                <span class="genre">Synthwave</span>
+                                <span class="price">$29.00</span>
+                            </div>
+                            <h3>Cyber Punk</h3>
+                            <button class="btn-add">Add to Cart</button>
+                        </div>
+                    </div>
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <div class="overlay">
+                                <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                            </div>
+                            <img src="https://placehold.co/300x300/1a1a1a/eab308?text=Gold" alt="Gold">
+                        </div>
+                        <div class="product-details">
+                            <div class="product-meta">
+                                <span class="genre">Hip Hop</span>
+                                <span class="price">$32.00</span>
+                            </div>
+                            <h3>Golden Era</h3>
+                            <button class="btn-add">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#"><i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">FUSE1<span class="dot">.</span></div>
+                <p>Empowering producers with world-class sound design tools.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <a href="shop.html">All Packs</a>
+                <a href="#">Bundles</a>
+                <a href="plugins.html">Plugins</a>
+                <a href="#">Gift Cards</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">Contact Us</a>
+                <a href="#">FAQ</a>
+                <a href="#">License</a>
+                <a href="account.html">Account</a>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Stay Updated</h4>
+                <p>Get exclusive deals and free sounds.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2025 FUSE1 Audio. All rights reserved.</p>
+            <div class="payment-icons">
+                <i class="fa-brands fa-cc-visa"></i>
+                <i class="fa-brands fa-cc-mastercard"></i>
+                <i class="fa-brands fa-cc-paypal"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Player -->
+    <div class="sticky-player">
+        <div class="container player-container">
+            <div class="track-info">
+                <img src="https://placehold.co/50x50/333/fff" alt="Art" id="player-art">
+                <div class="track-text">
+                    <h4 id="player-title">Select a track</h4>
+                    <p id="player-artist">FUSE1</p>
+                </div>
+            </div>
+            <div class="player-controls">
+                <button class="ctrl-btn"><i class="fa-solid fa-backward-step"></i></button>
+                <button class="ctrl-btn play-pause-main"><i class="fa-solid fa-play"></i></button>
+                <button class="ctrl-btn"><i class="fa-solid fa-forward-step"></i></button>
+            </div>
+            <div class="player-progress">
+                <span class="time current">0:00</span>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill"></div>
+                </div>
+                <span class="time total">0:00</span>
+            </div>
+            <div class="player-volume">
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" min="0" max="100" value="80">
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
